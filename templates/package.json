@@ -1,0 +1,24 @@
+{
+  "name": "nextjs-template",
+  "version": "2.0.0",
+  "description": "Production-ready Next.js App Router frontend template with Redux & RTK Query",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "deps:update": "npx npm-check-updates -u && npm install"
+  },
+  "dependencies": {
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "@reduxjs/toolkit": "^2.11.2",
+    "react-redux": "^9.2.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.0.0",
+    "eslint-config-next": "^16.1.6"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "create-next-structure",
+  "version": "1.0.0",
+  "main": "index.js",
+  "bin": {
+    "create-next-structure": "bin/index.js"
+  },
+  "type": "module",
+  "description": "Opinionated, industry-standard Next.js template that makes it easy to create and maintain projects. Designed to teach a clear folder structure and coding patterns so teams and learners can follow best practices. Includes Redux Toolkit, RTK Query, auth helpers, reusable UI components, and example pages.",
+  "keywords": [
+    "nextjs",
+    "redux",
+    "rtk-query",
+    "template",
+    "create",
+    "cli",
+    "starter"
+  ],
+  "author": "MD. Sifat Islam",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stackmatrixdev/create-next-structure.git"
+  },
+  "homepage": "https://github.com/stackmatrixdev/create-next-structure#readme",
+  "bugs": {
+    "url": "https://github.com/stackmatrixdev/create-next-structure/issues"
+  },
+  "files": [
+    "bin",
+    "templates",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^9.2.0",
+    "ora": "^7.0.1",
+    "update-notifier": "^7.3.1"
+  }
+}

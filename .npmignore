@@ -1,0 +1,9 @@
+# Exclude template build artifacts and node_modules from published package
+templates/node_modules/
+templates/package-lock.json
+templates/.next/
+templates/.env.local
+*.log
+.DS_Store
+
+# keep bin, templates (without node_modules), README.md
